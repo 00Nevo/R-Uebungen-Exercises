@@ -1,5 +1,7 @@
+Currently working on the following. 
 
-Discovering statistics using r
+Discovering statistics Using R 
+Andy Field | Jeremy Miles | Zoë Field
 
 1 Why is my evil lecturer forcing me to learn statistics? 1
 1.1. What will this chapter tell me? 1 1
