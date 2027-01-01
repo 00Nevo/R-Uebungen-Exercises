@@ -1,2 +1,2 @@
 # R-Uebungen-Exercises
-Rivisiting R after having completed an beginner R course with ArcGis at University
+Revisiting R after completing a beginner-level R course at university, which included ArcGIS.
